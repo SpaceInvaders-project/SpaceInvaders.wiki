@@ -17,7 +17,7 @@ Our group extended a Python/Pygame Space Invaders codebase. Each team member was
 
 ## Asset credits
 ### Sounds and music: pixabay.com
-### Images: 
+### Images: Created using https://www.piskelapp.com/p/create/sprite/
 ### Tutorials: 
 ### https://www.youtube.com/watch?v=PFMoo_dvhyw
 ### https://www.youtube.com/watch?v=5ArbNlr6Rpw
